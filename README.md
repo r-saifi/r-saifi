@@ -10,9 +10,6 @@ Computer Science Engineering Student • AI Enthusiast • Full Stack Developer
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&color=00F7FF&lines=Computer+Science+Student;AI+%7C+Full+Stack+Developer;Building+Real+World+Projects;Always+Learning+New+Technologies" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=r-saifi&label=Profile+Views&color=0e75b6&style=flat-square" />
-</p>
 
 <p align="center">
 <a href="https://github.com/r-saifi">
